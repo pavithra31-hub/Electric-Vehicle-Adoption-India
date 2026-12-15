@@ -43,3 +43,14 @@ Data cleaning, data modelling, DAX calculations, data visualisation, dashboard d
 Data Source
 
 Codebasics Resume Project Challenge #15 – Electric Vehicle Market Analysis.
+## Dashboard Preview
+
+![EV Dashboard](Dashboard.Png)
+
+
+
+
+
+
+
+Codebasics Resume Project Challenge #15 – Electric Vehicle Market Analysis.
